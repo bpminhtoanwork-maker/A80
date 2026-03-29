@@ -1,0 +1,63 @@
+/* Custom Styles */
+.tab-active {
+    border-bottom: 4px solid #4338ca;
+    color: #4338ca;
+    font-weight: bold;
+    background: #eef2ff;
+}
+
+.input-field {
+    width: 100%;
+    border: 2px solid #e2e8f0;
+    padding: 12px;
+    border-radius: 12px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.input-field:focus {
+    border-color: #6366f1;
+}
+
+.label-title {
+    font-size: 0.75rem;
+    font-weight: 800;
+    color: #64748b;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+    display: block;
+}
+
+.room-card {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    border-radius: 20px;
+}
+
+.room-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1);
+}
+
+.report-card {
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+    border: 1px solid #f1f5f9;
+    overflow: hidden;
+}
+
+.status-tag {
+    font-size: 0.65rem;
+    padding: 4px 8px;
+    border-radius: 9999px;
+    font-weight: 800;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+    animation: fadeIn 0.4s ease-out forwards;
+}
